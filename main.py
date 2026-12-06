@@ -1,4 +1,4 @@
-print("Login Feature Implement")
+print("Logout Feature Implement")
 # 3 Phases of every project
 
 # feature login assigned by project manager
